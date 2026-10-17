@@ -9,6 +9,7 @@
 - [x] v0.7 — franc as its own unit with a franc = dirham switch, wrapped example chips, Moroccan-money page background — #18–#20 (released as v0.7.0)
 - [x] v0.8 — Rif region (douro 0.5 DH, الميا 50 DH), Oujda douro 0.05 DH — #22 (released as v0.8.0)
 - [x] v0.9 — read-aloud in every interface language, AA contrast, zero layout shift (Lighthouse 98–100), `npm run e2e:voice` (25 checks) — #24 (released as v0.9.0–v0.9.2)
+- [x] v1.0 — new name **Hsabli · حسبلي** because chhal.ma is an unrelated site; hsabli.ma is free on wadi.ma — #28 (released as v1.0.0)
 
 ## Next
 - Confirm the doro value city by city (use the "Regional value" issue form).

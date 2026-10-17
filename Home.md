@@ -1,6 +1,6 @@
-# Darija Money Converter — Wiki
+# Hsabli · حسبلي — Darija Money Converter Wiki
 
-> شحال؟ Chhal? — type or say a Moroccan price ("عشرين ألف ريال", "jouj dlmelyoun") and get Dirham, or the other way round. Offline PWA.
+> حسبلي Hsabli ("count it for me"), called *Chhal?* until v0.9 — type or say a Moroccan price ("عشرين ألف ريال", "jouj dlmelyoun") and get Dirham, or the other way round. Offline PWA.
 
 **Live app:** https://darija-money-converter.vercel.app
 
