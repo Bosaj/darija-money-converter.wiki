@@ -8,6 +8,7 @@
 - [x] v0.6 — live rates API with daily change and 30-day history, Moroccan-star coin, Darija voice in/out, place detection — #13–#16 (released as v0.6.0)
 - [x] v0.7 — franc as its own unit with a franc = dirham switch, wrapped example chips, Moroccan-money page background — #18–#20 (released as v0.7.0)
 - [x] v0.8 — Rif region (douro 0.5 DH, الميا 50 DH), Oujda douro 0.05 DH — #22 (released as v0.8.0)
+- [x] v0.9 — read-aloud in every interface language, AA contrast, zero layout shift (Lighthouse 98–100), `npm run e2e:voice` (25 checks) — #24 (released as v0.9.0–v0.9.2)
 
 ## Next
 - Confirm the doro value city by city (use the "Regional value" issue form).
