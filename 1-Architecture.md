@@ -14,8 +14,6 @@ Client-side only: a React + Vite PWA. No backend, no analytics.
 - "عشرين درهم و خمسين" reads the trailing number as santim (20.50 DH).
 - "ربع" is 4 before "مية" or "آلاف", and a quarter after "و" or before a singular magnitude ("ربع مليون").
 - Clitics are peeled: و (and), ب (for), ال (the), د (of), ل.
-- Regional douros: Rif (Nador, Al Hoceima) 1 douro = 0.5 DH and الميا (مية دورو) = 50 DH; Oujda 1 douro = 0.05 DH (a rial). Presets live in `conventions.json` (`oriental`, `rif`, `north`), all flagged unverified.
-- "فرنك" / franc is its own unit worth one santim (its name until 1974). `resolveUnits(preset, custom, rates, franc)` takes `'dirham'` to make it a whole dirham instead, flagged unverified; the API exposes it as `?franc=dirham`.
 
 ## Modules
 | File | Role |
@@ -30,7 +28,6 @@ Client-side only: a React + Vite PWA. No backend, no analytics.
 | `lib/souk.ts` | Haggle offers, cash breakdown, cheat sheet, quiz |
 | `lib/place.ts` | Offline nearest-city / country detection |
 | `hooks/voice.ts` | Speech-to-text and text-to-speech |
-| `components/Backdrop.tsx` | Decorative page background: zellige field, glows, drifting coins, notes and money words |
 | `api/rates.ts` | Public rates API: latest + daily change + 30-day history |
 | `api/convert.ts` | Public Darija conversion API |
 
